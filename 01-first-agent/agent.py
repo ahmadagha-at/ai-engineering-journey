@@ -9,7 +9,6 @@ load_dotenv(Path(__file__).with_name(".env"))
 
 endpoint = os.environ["FOUNDRY_PROJECT_ENDPOINT"]
 agent_name = os.environ["FOUNDRY_AGENT_NAME"]
-user_message = "Hi " + agent_name
 
 with (
     DefaultAzureCredential() as credential,
@@ -22,10 +21,18 @@ with (
 
     openai_client = project_client.get_openai_client(agent_name=agent_name)
 
+    print("Type 'exit' to end the chat.")
     conversation = openai_client.conversations.create()
-    response = openai_client.responses.create(
-        conversation=conversation.id,
-        input=[{"role": "user", "content": user_message}],
-    )
 
-    print(f"Response output: {response.output_text}")
+    while True:
+        user_message = input("You: ").strip()
+        if user_message.lower() == "exit":
+            break
+        if not user_message:
+            continue
+
+        response = openai_client.responses.create(
+            conversation=conversation.id,
+            input=[{"role": "user", "content": user_message}],
+        )
+        print(f"Agent: {response.output_text}")
