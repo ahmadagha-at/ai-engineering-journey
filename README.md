@@ -2,11 +2,16 @@
 
 # AI Engineering Journey
 
-I'm learning AI engineering on Microsoft Azure and preparing for the **AI-103 exam**. I'm using [Microsoft's official study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103) as my roadmap.
+Ich lerne AI Engineering mit Microsoft Azure und bereite mich auf die Zertifizierungsprüfung **AI-103** vor. Als Roadmap nutze ich den [offiziellen Lernleitfaden von Microsoft](https://learn.microsoft.com/de-de/credentials/certifications/resources/study-guides/ai-103).
 
-## What I'm learning
+## Was ich lerne
 
-- Build AI agents with Microsoft Foundry and Python
-- Ground answers in my own documents using retrieval-augmented generation (RAG)
-- Analyze text, images, and speech with Azure
-- Evaluate the quality and safety of my AI applications
+- KI-Agenten mit Microsoft Foundry und Python entwickeln
+- Eigene Dokumente als Quellen für Antworten nutzen (RAG)
+- Texte, Bilder und Sprache mit Azure analysieren
+- Die Qualität und Sicherheit meiner KI-Anwendungen prüfen
+
+## Meine Projekte
+
+1. **[RAG – Fragen zur Reisekostenrichtlinie](01-rag/README.md)** – Mein Agent durchsucht die [Richtlinie](document.txt) in Microsoft Foundry und nennt den passenden Abschnitt in seiner Antwort.
+2. **[Function Calling – Hotelkosten berechnen](02-function-calling/README.md)** – Der Agent übergibt die Anzahl der Nächte und den Preis pro Nacht an meine Python-Funktion. Sie berechnet die Erstattung mit einer Obergrenze von 137 € pro Nacht. Der Agent erklärt das Ergebnis im Chat.
