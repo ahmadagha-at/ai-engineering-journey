@@ -15,3 +15,7 @@ Ich lerne AI Engineering mit Microsoft Azure und bereite mich auf die Zertifizie
 
 1. **[RAG – Fragen zur Reisekostenrichtlinie](01-rag/README.md)** – Mein Agent durchsucht die [Richtlinie](document.txt) in Microsoft Foundry und nennt den passenden Abschnitt in seiner Antwort.
 2. **[Function Calling – Hotelkosten berechnen](02-function-calling/README.md)** – Der Agent übergibt die Anzahl der Nächte und den Preis pro Nacht an meine Python-Funktion. Sie berechnet die Erstattung mit einer Obergrenze von 137 € pro Nacht. Der Agent erklärt das Ergebnis im Chat.
+
+## Weitere Projekte
+
+[Spring Boot](https://github.com/ahmadagha-at/spring-boot-journey) · [Web Development](https://github.com/ahmadagha-at/web-development-journey) · [Docker](https://github.com/ahmadagha-at/docker)
