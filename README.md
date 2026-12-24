@@ -1,21 +1,25 @@
-<img src="https://upload.wikimedia.org/wikipedia/commons/9/96/Microsoft_logo_%282012%29.svg" alt="Microsoft" width="180">
-
 # AI Engineering Journey
 
-Ich lerne AI Engineering mit Microsoft Azure und bereite mich auf die Zertifizierungsprüfung **AI-103** vor. Als Roadmap nutze ich den [offiziellen Lernleitfaden von Microsoft](https://learn.microsoft.com/de-de/credentials/certifications/resources/study-guides/ai-103).
+<p>
+  <a href="https://developers.openai.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://svgl.app/library/openai_dark.svg"><img src="https://svgl.app/library/openai.svg" alt="OpenAI" title="OpenAI" height="26"></picture></a>
+  <a href="https://claude.com/resources/courses"><img src="https://cdn.simpleicons.org/anthropic/D97757" alt="Anthropic" title="Anthropic" height="26"></a>
+  <a href="https://learn.microsoft.com/training/"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/microsoft-color.svg" alt="Microsoft" title="Microsoft" height="26"></a>
+  <a href="https://cloud.google.com/learn/training"><img src="https://cdn.simpleicons.org/googlecloud/4285F4" alt="Google Cloud" title="Google Cloud" height="26"></a>
+  <a href="https://skillsbuild.org/"><img src="https://svgl.app/library/ibm.svg" alt="IBM" title="IBM" height="24"></a>
+  <a href="https://huggingface.co/learn"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/huggingface-color.svg" alt="Hugging Face" title="Hugging Face" height="26"></a>
+  <a href="https://skills.github.com/"><img src="https://cdn.simpleicons.org/github/858F9A" alt="GitHub" title="GitHub" height="26"></a>
+  <a href="https://www.databricks.com/learn/training"><img src="https://cdn.simpleicons.org/databricks/FF3621" alt="Databricks" title="Databricks" height="26"></a>
+  <a href="https://docs.n8n.io/"><img src="https://cdn.simpleicons.org/n8n/EA4B71" alt="n8n" title="n8n" height="26"></a>
+  <a href="https://academy.langchain.com/"><img src="https://cdn.simpleicons.org/langchain/36A18B" alt="LangChain" title="LangChain" height="26"></a>
+  <a href="https://learn.mongodb.com/"><img src="https://cdn.simpleicons.org/mongodb/24A148" alt="MongoDB" title="MongoDB" height="26"></a>
+  <a href="https://www.coursera.org/"><img src="https://cdn.simpleicons.org/coursera/397AFF" alt="Coursera" title="Coursera" height="26"></a>
+  <a href="https://www.classcentral.com/"><img src="https://www.google.com/s2/favicons?domain=classcentral.com&amp;sz=64" alt="Class Central" title="Class Central" height="26"></a>
+</p>
 
-## Was ich lerne
+I'm documenting my journey as I build AI applications and agents. My projects explore LLM APIs, tool calling, retrieval-augmented generation (RAG), the Model Context Protocol (MCP), and multi-agent systems. I also practice testing, securing, and deploying what I build.
 
-- KI-Agenten mit Microsoft Foundry und Python entwickeln
-- Eigene Dokumente als Quellen für Antworten nutzen (RAG)
-- Texte, Bilder und Sprache mit Azure analysieren
-- Die Qualität und Sicherheit meiner KI-Anwendungen prüfen
+I learn through selected free courses and documentation from Anthropic, Hugging Face, LangChain Academy, and other providers, alongside resources from OpenAI and Microsoft. I prototype in Python and apply what I learn in Java with Spring Boot.
 
-## Meine Projekte
-
-1. **[RAG – Fragen zur Reisekostenrichtlinie](01-rag/README.md)** – Mein Agent durchsucht die [Richtlinie](document.txt) in Microsoft Foundry und nennt den passenden Abschnitt in seiner Antwort.
-2. **[Function Calling – Hotelkosten berechnen](02-function-calling/README.md)** – Der Agent übergibt die Anzahl der Nächte und den Preis pro Nacht an meine Python-Funktion. Sie berechnet die Erstattung mit einer Obergrenze von 137 € pro Nacht. Der Agent erklärt das Ergebnis im Chat.
-
-## Weitere Projekte
+## More Projects
 
 [Spring Boot](https://github.com/ahmadagha-at/spring-boot-journey) · [Web Development](https://github.com/ahmadagha-at/web-development-journey) · [Docker](https://github.com/ahmadagha-at/docker)
