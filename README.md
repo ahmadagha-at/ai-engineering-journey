@@ -23,3 +23,11 @@ I learn through selected free courses and documentation from Anthropic, Hugging 
 ## More Projects
 
 [Spring Boot](https://github.com/ahmadagha-at/spring-boot-journey) · [Web Development](https://github.com/ahmadagha-at/web-development-journey) · [Docker](https://github.com/ahmadagha-at/docker)
+
+### Certificates
+
+**Databricks — AI Agent Fundamentals**
+
+I learned how agentic AI differs from traditional applications, how classic RAG compares with agentic RAG, and the fundamentals of agent architecture.
+
+[![Databricks AI Agent Fundamentals badge](https://api.accredible.com/v1/credential/generate_baked_badge?credential_id=205467267)](https://credentials.databricks.com/a4fcbae8-6f83-4269-b022-a2495637b92f#acc.vPLy8ml7)
