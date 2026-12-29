@@ -9,6 +9,12 @@ load_dotenv(Path(__file__).resolve().parents[1] / ".env")
 
 api_key = os.getenv("api_key_01")
 
+#---------------------------------------------------------
+#1 – Chatbot
+#(System, User und Assistant Messages; Conversation History;
+# Context Window; Temperature; Streaming; Token Usage)
+#---------------------------------------------------------
+
 # The conversation history stays in messages while the program runs: the system message sets the basic rules,
 # followed by user messages and assistant replies.
 messages = [
@@ -91,3 +97,49 @@ while True:
 
   print()
   messages.append({"role": "assistant", "content": "".join(assistant_parts)})
+
+#---------------------------------------------------------
+# 2 – Structured Outputs
+#---------------------------------------------------------
+
+response = requests.post(
+    url="https://openrouter.ai/api/v1/chat/completions",
+    headers={
+      "Authorization": f"Bearer {api_key}",
+      "Content-Type": "application/json",
+    },
+    json={
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Extract the person's name, age, and profession "
+                     "from this sentence: Max is 25 years old and "
+                     "works as a software developer.",
+        }
+      ],
+      "reasoning": {"enabled": True},
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "person_info",
+          "strict": True,
+          "schema": {
+            "type": "object",
+            "properties": {
+              "name": {"type": "string"},
+              "age": {"type": "integer"},
+              "profession": {"type": "string"},
+            },
+            "required": ["name", "age", "profession"],
+            "additionalProperties": False,
+          },
+        },
+      }
+    },
+  )
+
+response.raise_for_status()
+person_json = response.json()["choices"][0]["message"]["content"]
+person = json.loads(person_json)
+print("Structured output:", person)
