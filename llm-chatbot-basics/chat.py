@@ -9,7 +9,11 @@ load_dotenv(Path(__file__).resolve().parents[1] / ".env")
 
 api_key = os.getenv("api_key_01")
 
-messages = []
+# The conversation history stays in messages while the program runs: the system message sets the basic rules,
+# followed by user messages and assistant replies.
+messages = [
+  {"role": "system", "content": "Antworte kurz und auf Deutsch."}
+]
 
 while True:
   user_input = input("User: ")
@@ -28,10 +32,17 @@ while True:
     },
     json={
       "model": "deepseek/deepseek-v4.1-flash-1214",
-      "messages": messages,
+      # Keep the system instruction, but send only the last 12 chat messages,
+      # so requests stay smaller during long conversations.
+      "messages": messages[:1] + messages[1:][-12:],
+      # A low temperature usually makes wording more predictable;
+      # it does not directly limit response length or token usage.
+      "temperature": 0.2,
       "reasoning": {"enabled": True},
+      # The API returns the response in pieces instead of as one complete JSON object.
       "stream": True
     },
+    # requests reads the streamed HTTP response in chunks for iter_lines().
     stream=True
   )
 
