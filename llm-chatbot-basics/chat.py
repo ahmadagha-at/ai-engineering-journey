@@ -51,6 +51,9 @@ while True:
   assistant_parts = []
   print("Assistent: ", end="", flush=True)
 
+  #to see token total_tokens
+  usage = []
+
   for line in response.iter_lines(decode_unicode=True, chunk_size=1):
     if not line or not line.startswith("data:"):
       continue
@@ -60,16 +63,31 @@ while True:
       break
 
     chunk = json.loads(data)
+
+    if "usage" in chunk:
+      usage = chunk["usage"]
+
     choices = chunk.get("choices", [])
     if not choices:
       continue
 
     content = choices[0].get("delta", {}).get("content")
+
     if content:
       for character in content:
         print(character, end="", flush=True)
-        time.sleep(0.03)
+        time.sleep(0.01)
       assistant_parts.append(content)
+
+  #token output
+  if usage:
+    print(
+      f"\nTokens — Input: {usage.get('prompt_tokens')}, "
+      f"Output: {usage.get('completion_tokens')}, "
+      f"Total: {usage.get('total_tokens')}"
+    )
+  else:
+    print("\nKeine Usage-Daten im Stream erhalten.")
 
   print()
   messages.append({"role": "assistant", "content": "".join(assistant_parts)})
