@@ -1,0 +1,35 @@
+FIKTIVE HOTELINFORMATIONEN – NUR FÜR DIE RAG-LERNÜBUNG
+
+Hotel Sonnenblick
+
+Das Hotel Sonnenblick ist ein vollständig erfundenes kleines Hotel in der ebenfalls erfundenen Stadt Seeburg. Es liegt am Ufer des Silbersees. Alle Angaben und Preise in dieser Datei sind ausgedacht und gehören nicht zu einem echten Hotel.
+
+PREISE PRO NACHT
+- Einzelzimmer: 85 Euro
+- Doppelzimmer: 120 Euro
+- Familienzimmer für bis zu vier Personen: 175 Euro
+- Das Frühstück kostet zusätzlich 12 Euro pro Person und Nacht. Kinder unter sechs Jahren frühstücken kostenlos.
+- Die Preise gelten pro Zimmer und Nacht. Die örtliche Tourismusabgabe von 3 Euro pro Person und Nacht ist nicht enthalten.
+
+CHECK-IN UND CHECK-OUT
+- Check-in ist ab 15:00 Uhr möglich.
+- Check-out ist bis 11:00 Uhr.
+- Eine Anreise nach 20:00 Uhr muss vorher telefonisch angekündigt werden.
+
+AUSSTATTUNG UND SERVICE
+- Kostenloses WLAN ist in allen Zimmern und Gemeinschaftsbereichen verfügbar.
+- Ein Parkplatz im Freien kostet 8 Euro pro Nacht. Eine Reservierung ist erforderlich.
+- Das Hotelrestaurant ist täglich von 18:00 bis 21:30 Uhr geöffnet. Frühstück wird von 07:00 bis 10:00 Uhr serviert.
+- Ein kleiner Wellnessbereich mit Sauna ist täglich von 16:00 bis 21:00 Uhr geöffnet. Die Nutzung kostet 10 Euro pro Person und Aufenthalt.
+- Das Hotel liegt etwa 10 Gehminuten vom Bahnhof Seeburg entfernt.
+
+REGELN
+- Haustiere sind nur nach vorheriger Anmeldung erlaubt. Die Gebühr beträgt 15 Euro pro Tier und Nacht.
+- Eine kostenfreie Stornierung ist bis 48 Stunden vor der geplanten Anreise möglich.
+- Bei einer späteren Stornierung wird der Preis der ersten Übernachtung berechnet.
+- Alle Zimmer sind Nichtraucherzimmer.
+
+KONTAKT
+- Telefon: 030 555 0142
+- E-Mail: hallo@hotel-sonnenblick.example
+- Die Adresse und Kontaktdaten sind ebenfalls erfunden.
