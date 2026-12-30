@@ -20,10 +20,6 @@ I'm documenting my journey as I build AI applications and agents. My projects ex
 
 I learn through selected free courses and documentation from Anthropic, Hugging Face, LangChain Academy, and other providers, alongside resources from OpenAI and Microsoft. I prototype in Python and apply what I learn in Java with Spring Boot.
 
-## More Projects
-
-[Spring Boot](https://github.com/ahmadagha-at/spring-boot-journey) · [Web Development](https://github.com/ahmadagha-at/web-development-journey) · [Docker](https://github.com/ahmadagha-at/docker)
-
 ### Certificates
 
 **Databricks — AI Agent Fundamentals**
@@ -31,3 +27,9 @@ I learn through selected free courses and documentation from Anthropic, Hugging 
 I learned how agentic AI differs from traditional applications, how classic RAG compares with agentic RAG, and the fundamentals of agent architecture.
 
 [![Databricks AI Agent Fundamentals badge](https://api.accredible.com/v1/credential/generate_baked_badge?credential_id=205467267)](https://credentials.databricks.com/a4fcbae8-6f83-4269-b022-a2495637b92f#acc.vPLy8ml7)
+
+**IBM SkillsBuild — Generative AI Essentials: Using LLMs to Work with Data**
+
+I learned how to use large language models with IBM tools to summarize meetings and classify customer reviews.
+
+<a href="https://www.credly.com/badges/ab302de5-fba8-474c-8145-0df4dddd70fa"><img src="https://images.credly.com/size/340x340/images/f3f8fc51-e8e4-4b1e-b9a9-44100cf3c465/Generative_20AI_20Essentials_20Using_20LLMs_20to_20Work_20with_20Data.png" alt="IBM SkillsBuild Generative AI Essentials: Using LLMs to Work with Data badge" width="400"></a>
